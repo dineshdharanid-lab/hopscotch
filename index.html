@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hopscotch Pub Coonoor</title>
+    <meta name="description" content="Crafted cocktails, buzzing beats & Nilgiri nights that never end.">
+    <!-- Google Fonts for Modern Sans-Serif and Refined Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap"
+        rel="stylesheet">
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Hero Section Wrapper (Dark Theme) -->
+    <div class="hero-wrapper">
+        <!-- Floating Particles Container -->
+        <div class="particles-container" id="particles-container"></div>
+
+        <!-- Hero Section -->
+        <main class="hero-section">
+            <!-- Glassmorphism Panel -->
+            <div class="glass-panel">
+                <!-- Space for Logo -->
+                <div class="logo">
+                    <img src="logo.png" alt="Hopscotch Logo">
+                </div>
+
+                <!-- Main Content -->
+                <h1 class="fade-in-up">Hopscotch</h1>
+                <p class="subtitle fade-in-up delay-1">
+                    Crafted cocktails, buzzing beats & Nilgiri nights that never end.
+                </p>
+                <button class="cta-btn fade-in-up delay-2">Explore the Vibe</button>
+
+                <!-- Contact Details Added Here -->
+                <div class="contact-details fade-in-up delay-2">
+                    <p>Phone: <a href="tel:+918077831592" aria-label="Call Hopscotch Phone">+91 8077 831 592</a></p>
+                    <p>Instagram: <a href="https://instagram.com/hopscotchpubcoonoor" target="_blank"
+                            rel="noopener noreferrer">@hopscotchpubcoonoor</a></p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Booking Section (Figma Light Theme) -->
+    <section class="booking-section">
+        <div class="booking-content">
+            <h2 class="serif">Excellent Bar<br><i class="italic">in Coonoor for</i><br>Rest and Events</h2>
+            <p class="description">
+                We specialize in creating memorable and successful events<br>for our clients in Coonoor.
+            </p>
+            <button class="primary-btn">BOOKING REQUEST</button>
+        </div>
+        <div class="booking-form-card">
+            <h3 class="serif italic">Make a Reservation</h3>
+            <form class="reservation-form">
+                <div class="input-group">
+                    <input type="text" placeholder="Your Name" required>
+                </div>
+                <div class="input-group">
+                    <input type="tel" placeholder="Phone" required>
+                </div>
+                <div class="input-group select-wrapper">
+                    <input type="text" placeholder="Date & Time" required>
+                </div>
+                <div class="checkbox-group">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">I agree that my submitted data is being<br>collected and stored.</label>
+                </div>
+                <button type="submit" class="submit-btn" aria-label="Submit booking request">BOOKING REQUEST</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Events Section (Figma Light Theme) -->
+    <section class="events-section">
+        <div class="events-header">
+            <span class="eyebrow">Let's Plan your</span>
+            <h2 class="serif italic">Event Together</h2>
+            <p class="description">
+                We understand that every detail is important, and we are here to ensure that<br>your event is a success
+                from start to finish.
+            </p>
+        </div>
+
+        <div class="events-grid">
+            <div class="event-card">
+                <div class="card-image bg-event-1"></div>
+                <h4 class="serif italic">Exclusive Events</h4>
+            </div>
+            <div class="event-card border-card">
+                <div class="card-image bg-event-2"></div>
+                <h4 class="serif italic">Private Bartender</h4>
+            </div>
+            <div class="event-card">
+                <div class="card-image bg-event-3"></div>
+                <h4 class="serif italic">Poker Event</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+
+</html>
